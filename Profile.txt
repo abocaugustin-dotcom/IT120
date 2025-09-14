@@ -5,3 +5,9 @@ Gender : Male
 Age : 20
 Birthday : August 20, 2005
 Contacts : 09851011273
+Birth of Place : Guinabsan Buenavista
+Religion : Catholic
+Father's Name : Ruel Aboc
+Occupation : Driver
+Mother's Name : Analiza Aboc
+Occupation : OFW
